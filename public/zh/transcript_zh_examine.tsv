@@ -9344,7 +9344,7 @@ A cargo crate of fruit destined for Port Khazard.	一箱运往卡扎德港的水
 A cargo crate of gunpowder destined for Port Khazard.	一箱运往卡扎德港的火药。	examine	item	Crate of gunpowder
 A cargo crate of herbs destined for Port Khazard.	一箱运往卡扎德港的草药。	examine	item	Crate of herbs
 A cargo crate of huasca destined for Port Khazard.	一箱运往卡扎德港的死藤。	examine	item	Crate of huasca
-A cargo crate of kyatt teeth destined for Port Khazard.	一箱运往卡扎德港的凯亚特牙齿。	examine	item	Crate of kyatt teeth
+A cargo crate of kyatt teeth destined for Port Khazard.	一箱运往卡扎德港的剑齿虎牙齿。	examine	item	Crate of kyatt teeth
 A cargo crate of planks destined for Port Khazard.	一箱运往卡扎德港的木板。	examine	item	Crate of planks
 A cargo crate of platebodies destined for Port Khazard.	一箱运往卡扎德港的胸甲。	examine	item	Crate of platebodies
 A cargo crate of red coral destined for Port Khazard.	一箱运往卡扎德港的红珊瑚。	examine	item	Crate of red coral
@@ -14878,7 +14878,7 @@ Used to squeeze moisture from the hide.	用于挤干兽皮中的水分。	examin
 Danger!	危险！	examine	object	Danger sign
 This tells you which way is which.	这个告诉你方向。	examine	object	Signpost
 Ye olde Shrimp and Parrot.	古式虾与鹦鹉酒馆。	examine	object	Sign
-The Blue Moon Inn - Licensed to sell intoxicating liquor.	蓝月酒馆——获准销售烈酒。	examine	object	Sign
+The Blue Moon Inn - Licensed to sell intoxicating liquor.	蓝月旅馆——获准销售烈酒。	examine	object	Sign
 The Jolly Boar - Purveyors of fine brews.	快乐野猪酒馆——佳酿供应商。	examine	object	Sign
 The Rusty Anchor - Licensed to sell intoxicating beverages.	生锈铁锚酒馆——获准销售含酒精饮料。	examine	object	Sign
 The Shrimp and Parrot - Licensed to sell dangerous liquids.	虾与鹦鹉酒馆——获准销售危险液体。	examine	object	Sign
@@ -15187,7 +15187,7 @@ The Dancing Donkey Inn.	跳舞驴酒馆。	examine	object	Sign
 The Jolly Boar Inn.	快乐野猪酒馆。	examine	object	Sign
 Varrock Swords.	维洛克城的剑铺。	examine	object	Sign
 Horvik's Smithy.	霍维克的铁匠铺。	examine	object	Sign
-The Blue Moon Inn.	蓝月酒馆。	examine	object	Sign
+The Blue Moon Inn.	蓝月旅馆。	examine	object	Sign
 Bank of Gielinor.	基利诺尔银行。	examine	object	Sign
 Some kind of training facility.	某种训练设施。	examine	object	Sign
 'Aris, fortune-teller. Guaranteed no waiting.'	'阿里斯，占卜师。保证随到随占。''	examine	object	Sign
@@ -23838,7 +23838,7 @@ A display showing the Armour of the Cloud Titan.	一个展示云泰坦盔甲的�
 A display showing a statue built by the Old Ones.	一个展示古老者建造雕像的展柜。	examine	object	Old One Statue
 A display showing the Fang of the Colossal Wyrm.	一个展示巨型蛇龙毒牙的展柜。	examine	object	Fang of the Colossal Wyrm
 A statue of King Maximus. It was he who ordered the construction of the Fortis Colosseum.	一尊马克西穆斯国王的雕像。正是他下令建造了福蒂斯竞技场。	examine	object	Statue of King Maximus
-A statue of the mighty Sun Queen, Zyanyi Arkan.	一尊强大的太阳女王齐安伊.阿坎的雕像。	examine	object	Statue of Queen Zyanyi
+A statue of the mighty Sun Queen, Zyanyi Arkan.	一尊强大的太阳女王齐扬伊.阿坎的雕像。	examine	object	Statue of Queen Zyanyi
 A statue of the glorious Prince of Varlamore, Itzla Arkan.	一尊荣耀的瓦拉莫尔王子伊茨拉.阿坎的雕像。	examine	object	Statue of Prince Itzla
 A statue of the ferocious Fremennik warrior, Freja the Kyatess.	一尊凶猛的费明尼克战士弗雷娅.凯亚特斯的雕像。	examine	object	Statue of Freja
 The statue seems to have been beheaded... How strange.	雕像似乎被斩首了……真奇怪。	examine	object	Statue of Emperor Imafore

@@ -1861,7 +1861,7 @@ Members have unlocked: Butter and Cave eel.	会员已解锁：黄油和洞穴鳗
 Members have unlocked: Chocolate bomb and Fried onion (topping ingredient).	会员已解锁：巧克力炸弹和炸洋葱（配料原料）。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 Members have unlocked: Bass.	会员已解锁：鲈鱼。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 You have unlocked: Chocolate cake.	你已解锁：巧克力蛋糕。	lvl_up_msg	wiki_rescrape	wiki_rescrape
-Members have unlocked: Baked potatoes with egg and tomato and Kyatt.	会员已解锁：番茄炒蛋烤土豆和凯亚特。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members have unlocked: Baked potatoes with egg and tomato and Kyatt.	会员已解锁：番茄炒蛋烤土豆和剑齿虎。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 Members have unlocked: Botanical pie.	会员已解锁：植物派。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 Members have unlocked: Lava eel.	会员已解锁：熔岩鳗。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 Members have unlocked: Chef's Delight.	会员已解锁：厨师的喜悦。	lvl_up_msg	wiki_rescrape	wiki_rescrape
@@ -2621,7 +2621,7 @@ Members: Cod: Restores 7 Hitpoints	会员：鳕鱼：恢复7点生命值	lvl_up_
 Can be cured with an anti-poison effect.	可通过抗毒效果治愈。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 1=Members: Prayer drain - Shows drain to a player's Prayer. Example: Frost Nagua in the Ruins of Tapoyauik.	1=会员：祈祷流失 - 显示玩家祈祷值的流失。例如：塔波亚乌伊克废墟中的冰那伽。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 1=Corrosion damage - Deals damage reduced by armour. May also apply a corrosion status effect, dealing damage in regular intervals.	1=腐蚀伤害 - 造成被护甲减免的伤害。还可能施加腐蚀状态效果，每隔一段时间造成伤害。	lvl_up_msg	wiki_rescrape	wiki_rescrape
-Members: Kyatt: Restores 17 Hitpoints	会员：凯亚特：恢复17点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Kyatt: Restores 17 Hitpoints	会员：剑齿虎：恢复17点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
 1=Nightmare Staff (with orb)	1=梦魇法杖（带宝珠）	lvl_up_msg	wiki_rescrape	wiki_rescrape
 Members have unlocked: Red topaz necklace and Spiked vambraces.	会员已解锁：红托帕石项链和尖刺护腕。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 You have unlocked: Emerald amulet.	你已解锁：绿宝石护符。	lvl_up_msg	wiki_rescrape	wiki_rescrape
@@ -2788,7 +2788,7 @@ Youhave unlocked: 6 Air runes per essence.	你已解锁：每块精华可制作 
 You have unlocked: Spirit trees: 3 planted at a time.	你已解锁：灵魂树：可同时种植 3 棵。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 You have unlocked: Hallowed Sepulchre (Floor 2), Stepping stones in the Necropolis, Mount Karuulm upper cliffside climb, Colossal Wyrm Advanced Course, Arceuus Library top level railing jump and Stepping	你已解锁：神圣墓穴（第2层）、死灵之城的踏脚石、卡鲁尔姆山上层崖壁攀爬、巨型蛇龙高级路线、阿西乌斯图书馆顶层的栏杆跳跃和踏脚石	lvl_up_msg	wiki_rescrape	wiki_rescrape
 You have unlocked: 5 Water runes per essence.	你已解锁：每份精华可制作5个水符石。	lvl_up_msg	wiki_rescrape	wiki_rescrape
-You have unlocked: Antidote++.	你已解锁：超级解毒药。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Antidote++.	你已解锁：优质解毒剂 ++。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 stone in the south of Wyrmscraig.	蛇龙崖南部的石头。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 You have unlocked: Pyramid Plunder - Room 5.	你已解锁：金字塔掠夺 - 第5房间。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 You can now use the Prayer Ultimate Strength	你现在可以使用祈祷：终极力量了	lvl_up_msg	wiki_rescrape	wiki_rescrape

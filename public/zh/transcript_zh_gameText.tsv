@@ -7077,7 +7077,7 @@ You spit-roast the bird.	你把鸟串起来烤。	gameText	wiki_rescrape	wiki_re
 You plant a rosemary seed in the flower patch.	你在花卉种植地种下一颗迷迭香种子。	gameText	wiki_rescrape	wiki_rescrape
 You feel your magical powers weaken.	你感觉自己的魔法力量变弱了。	gameText	wiki_rescrape	wiki_rescrape
 You search the crate....	你搜索箱子……	gameText	wiki_rescrape	wiki_rescrape
-You successfully cook the kyatt.	你成功烹饪了凯亚特。	gameText	wiki_rescrape	wiki_rescrape
+You successfully cook the kyatt.	你成功烹饪了剑齿虎。	gameText	wiki_rescrape	wiki_rescrape
 @mes_hl_gre@You can now claim a basic quetzal whistle blueprint from Pitri atop the Hunter Guild Tree.	@mes_hl_gre@你现在可以在猎人公会树顶的皮特里处领取基础绿咬鹃哨蓝图。	gameText	wiki_rescrape	wiki_rescrape
 Your weapon only has 100 charges left.	你的武器只剩下 100 次充能。	gameText	wiki_rescrape	wiki_rescrape
 The Nightmare will awaken in 30 seconds!	梦魇将在 30 秒后苏醒！	gameText	wiki_rescrape	wiki_rescrape
@@ -7239,7 +7239,7 @@ Kovac hands you your reward.	科瓦克把奖励交给了你。	gameText	wiki_res
 Gulluck gives you some coins as a tip.	古拉克给了你一些金币作为小费。	gameText	wiki_rescrape	wiki_rescrape
 You climb the stairs...	你爬上楼梯……	gameText	wiki_rescrape	wiki_rescrape
 You did not contribute enough to be worthy of a reward.	你的贡献不足以获得奖励。	gameText	wiki_rescrape	wiki_rescrape
-You need some bandages in order to heal Itzla.	你需要一些绷带才能治疗伊兹拉。	gameText	wiki_rescrape	wiki_rescrape
+You need some bandages in order to heal Itzla.	你需要一些绷带才能治疗伊茨拉。	gameText	wiki_rescrape	wiki_rescrape
 Level 20 Strength: Rune halberd (members-only)	等级20力量：符文戟（仅限会员）	gameText	wiki_rescrape	wiki_rescrape
 That can only be built by upgrading the previous piece of furniture.	只能通过升级上一件家具来建造。	gameText	wiki_rescrape	wiki_rescrape
 You need some logs and a knife to set a pitfall trap.	你需要一些原木和一把刀来设置陷坑陷阱。	gameText	wiki_rescrape	wiki_rescrape
@@ -7610,7 +7610,7 @@ Adept Contract: Go see Jess, upstairs of the building south of the church in Eas
 You have unlocked a new music track: @mes_hl_red@Last Man Standing	你解锁了一首新曲目：@mes_hl_red@最后幸存者	gameText	wiki_rescrape	wiki_rescrape
 @mes_hl_gre@You find a rare piece of the creature! Though without space in your inventory, it drops to the ground.	@mes_hl_gre@你发现了该生物的一件稀有部件！由于背包没有空间，它掉落在了地上。	gameText	wiki_rescrape	wiki_rescrape
 Charting complete: @sail_txt@Use your spyglass to admire Chartin' Charles McAtless in the cave on the Pandemonium.	制图完成：@sail_txt@使用你的望远镜欣赏潘德莫尼姆岛洞穴中的查廷.查尔斯.麦卡特利斯。	gameText	wiki_rescrape	wiki_rescrape
-You eat the kyatt meat.	你吃掉了凯亚特肉。	gameText	wiki_rescrape	wiki_rescrape
+You eat the kyatt meat.	你吃掉了剑齿虎肉。	gameText	wiki_rescrape	wiki_rescrape
 You have completed your task! You killed 18 Dwarves. You gained 498 xp.	你已完成任务！你杀死了 18 个矮人。你获得了 498 点经验。	gameText	wiki_rescrape	wiki_rescrape
 New item added to your collection log: Sailors' amulet (inert)	新物品已添加到你的收藏日志：水手护符 (未充能)	gameText	wiki_rescrape	wiki_rescrape
 You feel full afterwards.	之后你感到饱了。	gameText	wiki_rescrape	wiki_rescrape

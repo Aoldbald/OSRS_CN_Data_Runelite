@@ -4109,7 +4109,7 @@ Can you sell me something?	你能卖我点东西吗？	dialogue	Argo	Argo
 I'll come back another time.	我改天再来。	dialogue	Argo	Argo
 Hello there!	你好！	dialogue	Arhein	Arhein
 Hello! Who are you?	你好！你是谁？	dialogue	Arhein	Player
-The name's Arhein. I'm a local merchant. I have a variety of useful goods to sell here, and I also use my ship to deliver various items further afield.	我叫阿尔海因。我是当地商人。我这里有各种有用的商品出售，我也用我的船把各种物品运送到更远的地方。	dialogue	Arhein	Arhein
+The name's Arhein. I'm a local merchant. I have a variety of useful goods to sell here, and I also use my ship to deliver various items further afield.	我叫阿海因。我是当地商人。我这里有各种有用的商品出售，我也用我的船把各种物品运送到更远的地方。	dialogue	Arhein	Arhein
 Hello again!	又见面了！	dialogue	Arhein	Arhein
 What do you have for sale?	你有什么卖的？	dialogue	Arhein	Player
 All sorts of things! Why don't you take a look?	各种东西！你为什么不看看？	dialogue	Arhein	Arhein
@@ -4144,7 +4144,7 @@ Thanks.	谢谢。	dialogue	Aris	Player
 Stop calling me that!	别那样叫我！	dialogue	Aris	Player
 In the scheme of things you are very young.	从长远来看，你还很年轻。	dialogue	Aris	Aris
 Ok, but how old are you?	好吧，但你多大了？	dialogue	Aris	Player
-Count the number of legs on the stools in the Blue Moon inn, and multiply that number by seven.	数一数蓝月酒馆里凳子的腿数，然后乘以七。	dialogue	Aris	Aris
+Count the number of legs on the stools in the Blue Moon inn, and multiply that number by seven.	数一数蓝月旅馆里凳子的腿数，然后乘以七。	dialogue	Aris	Aris
 Er, yeah, whatever.	呃，是的，随便吧。	dialogue	Aris	Player
 Oh if it's in the scheme of things that's ok.	哦，如果是从长远来看那就没事。	dialogue	Aris	Player
 You show wisdom for one so young.	你展现了与年龄不符的智慧。	dialogue	Aris	Aris
@@ -6579,7 +6579,7 @@ Well there is the Varrock sewers. There are tales of untold horrors coming out a
 Sounds perfect! Where's the entrance?	听起来完美！入口在哪儿？	dialogue	Bartender	Player
 It's just to the east of the palace.	就在宫殿东边。	dialogue	Bartender	Bartender
 Heard any gossip?	听到什么八卦了吗？	dialogue	Bartender	Player
-I'm not that well up on the gossip out here. I've heard that the bartender in the Blue Moon Inn has gone a little crazy, he keeps claiming he is part of something called an online game.	我不太清楚这里的八卦。我听说蓝月酒馆的酒保有点疯了，他一直声称他是某个叫在线游戏的一部分。	dialogue	Bartender	Bartender
+I'm not that well up on the gossip out here. I've heard that the bartender in the Blue Moon Inn has gone a little crazy, he keeps claiming he is part of something called an online game.	我不太清楚这里的八卦。我听说蓝月旅馆的酒保有点疯了，他一直声称他是某个叫在线游戏的一部分。	dialogue	Bartender	Bartender
 What that means, I don't know. That's probably old news by now though.	那是什么意思，我不知道。不过那可能是旧闻了。	dialogue	Bartender	Bartender
 I'll have a beer please.	请给我一杯啤酒。	dialogue	Bartender	Bartender
 Any hints where I can go adventuring?	有什么我去哪里冒险的提示吗？	dialogue	Bartender	Bartender
@@ -8907,7 +8907,7 @@ Here is a copy of it. I made it before I gave you the original, try not to lose 
 How is it going?	进展如何？	dialogue	Brother Jered	Brother Jered
 Well thanks, I've just placed the advert in the Herald.	挺好的谢谢，我刚在先驱报上登了广告。	dialogue	Brother Jered	Player
 Lovely! Where are you meeting the candidates?	太好了！你在哪里见应聘者？	dialogue	Brother Jered	Brother Jered
-At the Blue Moon Inn, I'm going to head there now.	在蓝月酒馆，我这就过去。	dialogue	Brother Jered	Player
+At the Blue Moon Inn, I'm going to head there now.	在蓝月旅馆，我这就过去。	dialogue	Brother Jered	Player
 Hello [player name]. I thank you for helping us, we've been running out of ideas!	你好，[player name]。感谢你的帮助，我们快没主意了！	dialogue	Brother Jered	Brother Jered
 Hello! I saw an old lady sneaking around in the trees south of the monastery, that wouldn't be anything to do with you, would it?	你好！我看见有个老太太在修道院南边的树林里鬼鬼祟祟的，应该跟你没关系吧？	dialogue	Brother Jered	Brother Jered
 That sounds like Iffie, she is my accomplice! I'd be careful calling her an old lady!	那应该是伊菲，她是我的帮手！你叫她老太太可得小心点！	dialogue	Brother Jered	Player
@@ -14296,26 +14296,26 @@ C'mon, why won't this thing open?	拜托，这东西怎么打不开？	dialogue	
 Would you like me to give you a hand with that?	需要我帮你一把吗？	dialogue	Darkmeyer Slave	Player
 It's okay, I think I've got it... Agh, I thought I had it that time!	没事，我想我能搞定……啊，我以为那次能行！	dialogue	Darkmeyer Slave	Darkmeyer Slave
 Why are you searching this coffin?	你为什么在翻这个棺材？	dialogue	Darkmeyer Slave	Player
-I need to bring that mysterious stranger 100 Hallowed marks so that he can help me escape Darkmeyer.	我需要给那个神秘陌生人100个神圣印记，这样他才能帮我逃离达克迈尔。	dialogue	Darkmeyer Slave	Darkmeyer Slave
+I need to bring that mysterious stranger 100 Hallowed marks so that he can help me escape Darkmeyer.	我需要给那个神秘陌生人100个圣印，这样他才能帮我逃离达克迈尔。	dialogue	Darkmeyer Slave	Darkmeyer Slave
 100 seems like a lot. How many do you have so far?	100个好像很多。你现在有多少？	dialogue	Darkmeyer Slave	Player
 None.	没有。	dialogue	Darkmeyer Slave	Darkmeyer Slave
 I don't have 100 either.	我也没有100个。	dialogue	Darkmeyer Slave	Player
 That's okay. I'm sure I'll get this open eventually.	没关系。我相信我迟早能打开它。	dialogue	Darkmeyer Slave	Darkmeyer Slave
-I happen to have 100 Hallowed marks on me. I can give you some if you'd like?	我身上正好有100个神圣印记。如果你想要，我可以给你一些？	dialogue	Darkmeyer Slave	Player
+I happen to have 100 Hallowed marks on me. I can give you some if you'd like?	我身上正好有100个圣印。如果你想要，我可以给你一些？	dialogue	Darkmeyer Slave	Player
 Wow! You'd do that for me?	哇！你愿意为我这么做？	dialogue	Darkmeyer Slave	Darkmeyer Slave
 On second thoughts, I think I'll keep them for myself.	再想想，我觉得我还是自己留着吧。	dialogue	Darkmeyer Slave	Player
 Oh... You didn't have to tease me like that.	哦……你没必要这样逗我。	dialogue	Darkmeyer Slave	Darkmeyer Slave
 Sure. I'll probably find more while I'm down here anyway.	当然。反正我在这里可能还会找到更多。	dialogue	Darkmeyer Slave	Player
 I can't thank you enough! I can finally buy my freedom!	我感激不尽！我终于能买回我的自由了！	dialogue	Darkmeyer Slave	Darkmeyer Slave
 You're welcome!	不客气！	dialogue	Darkmeyer Slave	Player
-The slave departs as you hand him 100 Hallowed marks.	你把100个神圣印记交给奴隶后，他离开了。	dialogue	Darkmeyer Slave	Darkmeyer Slave
+The slave departs as you hand him 100 Hallowed marks.	你把100个圣印交给奴隶后，他离开了。	dialogue	Darkmeyer Slave	Darkmeyer Slave
 It feels nice to do the right thing.	做正确的事感觉真好。	dialogue	Darkmeyer Slave	Player
-Wait, why are you still here? I gave you the 100 Hallowed marks you need to escape.	等等，你为什么还在这里？我已经给了你逃离所需的100个神圣印记。	dialogue	Darkmeyer Slave	Player
+Wait, why are you still here? I gave you the 100 Hallowed marks you need to escape.	等等，你为什么还在这里？我已经给了你逃离所需的100个圣印。	dialogue	Darkmeyer Slave	Player
 I think you have me mistaken for someone else.	我想你把我错认成别人了。	dialogue	Darkmeyer Slave	Darkmeyer Slave
 ...	……	dialogue	Darkmeyer Slave	Player
 Now go away. I can't hear the locking mechanism with you breathing in my ear!	现在走开。你在我耳边呼吸，我听不到锁的机关声！	dialogue	Darkmeyer Slave	Darkmeyer Slave
-Don't give him 100 Hallowed marks.	不给他100个神圣印记。	dialogue	Darkmeyer Slave	Darkmeyer Slave
-Give him 100 Hallowed marks.	给他100个神圣印记。	dialogue	Darkmeyer Slave	Darkmeyer Slave
+Don't give him 100 Hallowed marks.	不给他100个圣印。	dialogue	Darkmeyer Slave	Darkmeyer Slave
+Give him 100 Hallowed marks.	给他100个圣印。	dialogue	Darkmeyer Slave	Darkmeyer Slave
 How am I supposed to get past this?	我该怎么过去？	dialogue	Darkmeyer Slave	Darkmeyer Slave
 Gah!	啊！	dialogue	Darkmeyer Slave	Darkmeyer Slave
 Hopefully I'll make it out of Darkmeyer one day.	希望有一天我能逃出达克迈尔。	dialogue	Darkmeyer Slave	Darkmeyer Slave
@@ -33161,7 +33161,7 @@ Who are you?	你是谁？	dialogue	Knight of the Lion	Player
 Woo wooo!	呜呜！	dialogue	Knight of the Lion	Knight of the Lion
 Don't you know? I am a proud Knight of the Lion, serving under the Justiciar of the Lion.	你不知道吗？我是骄傲的狮子骑士，服务于狮子审判者。	dialogue	Knight of the Lion	Knight of the Lion
 And you are the adventurer who disturbed my rest!	你是那个打扰我休息的冒险者！	dialogue	Knight of the Lion	Knight of the Lion
-Yeah... I'm not really all that sorry about that. I was searching for Hallowed marks. Although I didn't actually intend to disturb you if that's any consolation.	是啊……我对此并不怎么抱歉。我在找神圣印记。虽然我其实没打算打扰你，如果这能让你好受点的话。	dialogue	Knight of the Lion	Player
+Yeah... I'm not really all that sorry about that. I was searching for Hallowed marks. Although I didn't actually intend to disturb you if that's any consolation.	是啊……我对此并不怎么抱歉。我在找圣印。虽然我其实没打算打扰你，如果这能让你好受点的话。	dialogue	Knight of the Lion	Player
 Hallowed marks? That currency is reserved only for the devout followers of holy Saradomin. Are you a follower, adventurer?	神圣标记？那货币只保留给神圣萨拉多明的虔诚追随者。你是追随者吗，冒险者？	dialogue	Knight of the Lion	Knight of the Lion
 Yes, I follow Saradomin.	是的，我追随萨拉多明。	dialogue	Knight of the Lion	Player
 I see! Yes, I can sense that you at least carry some items bearing his symbol. Well met fellow follower! Do tell, what is the Justiciar of the Lion up to these days?	我明白了！是的，我能感觉到你至少携带了一些带有他符号的物品。幸会追随者同伴！请告诉我，狮子审判者最近在做什么？	dialogue	Knight of the Lion	Knight of the Lion
@@ -40120,8 +40120,8 @@ Alright then, let's get going...	好吧，那我们走……	dialogue	Mountain G
 You carefully follow the mountain guide to Nemus Retreat in the Auburn Valley.	你小心跟随登山向导到奥本谷的尼穆斯休养所。	dialogue	Mountain Guide	Mountain Guide
 No thanks.	不用了，谢谢。	dialogue	Mountain Guide	Player
 As you wish.	如你所愿。	dialogue	Mountain Guide	Mountain Guide
-Need a guide to get you to Quetzacalli?	需要向导带你去奎察卡利吗？	dialogue	Mountain Guide	Mountain Guide
-You carefully follow the mountain guide to Quetzacalli Gorge.	你小心跟随登山向导到奎察卡利峡谷。	dialogue	Mountain Guide	Mountain Guide
+Need a guide to get you to Quetzacalli?	需要向导带你去克察卡利吗？	dialogue	Mountain Guide	Mountain Guide
+You carefully follow the mountain guide to Quetzacalli Gorge.	你小心跟随登山向导到克察卡利峡谷。	dialogue	Mountain Guide	Mountain Guide
 Over the mountains?	过山吗？	dialogue	Mountain Guide	Player
 Indeed. The journey isn't too long, but I can help you avoid the dangerous stretches, letting you focus on enjoying the fresh mountain air.	确实。旅程不太长，但我可以帮你避开危险路段，让你专注于享受清新的山间空气。	dialogue	Mountain Guide	Mountain Guide
 Do you charge anything for the journey?	旅程收费吗？	dialogue	Mountain Guide	Player
@@ -45879,7 +45879,7 @@ I'm having second thoughts about the wedding.	我对婚礼有些犹豫。	dialog
 Yes, I think it's for the best.	是的，我想这样最好。	dialogue	Prince Brand	Prince Brand
 Maybe not.	也许不是。	dialogue	Prince Brand	Prince Brand
 Nilsal, [player name].	你好，[player name]。	dialogue	Prince Itzla Arkan	Prince Itzla Arkan
-Hey, Itzla. How are things going?	嘿，伊兹拉。事情进展如何？	dialogue	Prince Itzla Arkan	Player
+Hey, Itzla. How are things going?	嘿，伊茨拉。事情进展如何？	dialogue	Prince Itzla Arkan	Player
 Father should make a full recovery, though given that his would-be killers are still out there, that's not anywhere near as much comfort as it should be.	父亲应该会完全康复，但考虑到他的潜在杀手还在外面，这远没有应有的安慰作用。	dialogue	Prince Itzla Arkan	Prince Itzla Arkan
 I'm also still yet to hear from mother, but in the meantime, I've been thinking about what our next move should be. I don't have anything solid yet, but I'm sure I will soon.	我也还没收到母亲的消息，但与此同时，我一直在思考我们的下一步行动。我还没有具体的计划，但我相信很快会有。	dialogue	Prince Itzla Arkan	Prince Itzla Arkan
 In that case, I'll make sure to keep checking in.	那样的话，我会确保继续保持联系。	dialogue	Prince Itzla Arkan	Player
@@ -45896,7 +45896,7 @@ Prepare for the arrival of Queen Zyanyi Arkan!	准备迎接扎雅妮.阿坎女�
 Ah... This should be fun.	啊……这应该很有趣。	dialogue	Prince Itzla Arkan	Prince Itzla Arkan
 I'd love to hear it, but I have some things I need to do first.	我很想听，但我有些事情需要先做。	dialogue	Prince Itzla Arkan	Player
 Very well. I'll be here when you're ready.	很好。你准备好时我会在这里。	dialogue	Prince Itzla Arkan	Prince Itzla Arkan
-Hey, Itzla.	嘿，伊兹拉。	dialogue	Prince Itzla Arkan	Player
+Hey, Itzla.	嘿，伊茨拉。	dialogue	Prince Itzla Arkan	Player
 How are you doing?	你怎么样？	dialogue	Prince Itzla Arkan	Player
 Well, now that the local cult of murderers is no longer trying to kill me or my father, I'd say things are looking up.	嗯，既然当地的杀手邪教不再试图杀害我或我的父亲，我想事情正在好转。	dialogue	Prince Itzla Arkan	Prince Itzla Arkan
 I'm also finding I've got a bit more time on my hands now that things are all sorted. I suggested to mother I spend that time in the Colosseum. I don't know if she was totally convinced.	我也发现事情都解决后我有了更多空闲时间。我建议母亲让我花时间在竞技场。我不知道她是否完全信服。	dialogue	Prince Itzla Arkan	Prince Itzla Arkan
@@ -46321,8 +46321,8 @@ Gah!	啊！	dialogue	R2t2pnsh0Ty	r2t2pnsh0Ty
 If I'd been any slower, I would've lost my head!	要是再慢半拍，脑袋可就搬家了！	dialogue	R2t2pnsh0Ty	r2t2pnsh0Ty
 Buying that ring was definitely a wise investment.	买那个戒指绝对是明智的投资。	dialogue	R2t2pnsh0Ty	r2t2pnsh0Ty
 Well, the door to the next floor has already closed. Might as well take a break.	嗯，通往下一层的门已经关了。不如休息一下。	dialogue	R2t2pnsh0Ty	r2t2pnsh0Ty
-96... 97... 98... 99 Hallowed marks! Almost enough for that grapple!	96……97……98……99枚神圣印记！差不多够换那副抓钩了！	dialogue	R2t2pnsh0Ty	r2t2pnsh0Ty
-I can't wait until I have enough Hallowed marks to obtain a dark graceful outfit.	我迫不及待想攒够神圣印记，换一套黑暗优雅套装。	dialogue	R2t2pnsh0Ty	r2t2pnsh0Ty
+96... 97... 98... 99 Hallowed marks! Almost enough for that grapple!	96……97……98……99枚圣印！差不多够换那副抓钩了！	dialogue	R2t2pnsh0Ty	r2t2pnsh0Ty
+I can't wait until I have enough Hallowed marks to obtain a dark graceful outfit.	我迫不及待想攒够圣印，换一套黑暗优雅套装。	dialogue	R2t2pnsh0Ty	r2t2pnsh0Ty
 I prefer this floor. Those owls on the next one creep me out!	我更喜欢这一层。下一层那些猫头鹰真让人发毛！	dialogue	R2t2pnsh0Ty	r2t2pnsh0Ty
 Who's a cute bunny!	谁是可爱的小兔子！	dialogue	Rabbit	Player
 -sniff sniff-	-嗅嗅-	dialogue	Rabbit	Rabbit
@@ -47196,15 +47196,15 @@ Quetzal? What's a quetzal?	Quetzal？什么是 quetzal？	dialogue	Regulus Cento
 Well just look here to my dear companion, Primio, and you'll have your answer. Varlamore is a large and diverse kingdom, but thanks to our quetzals, navigating it is as straightforward as can be.	嗯，看看我亲爱的伙伴普里米奥，你就有答案了。瓦拉莫尔是一个庞大而多样化的王国，但多亏了我们的 quetzal，在这里航行变得非常简单。	dialogue	Regulus Cento	Regulus Cento
 Sounds exciting!	听起来很刺激！	dialogue	Regulus Cento	Player
 You're not wrong there. Nothing beats taking to the skies.	你说得没错。没有什么比翱翔天际更棒的了。	dialogue	Regulus Cento	Regulus Cento
-Speaking of which, Crown Prince Itzla Arkan has asked Primio and I to escort you to our capital city of Civitas illa Fortis, or Fortis as we prefer to call it. Is that something you'd be interested in?	说到这个，伊兹拉.阿坎王储让普里米奥和我护送你到我们的首都福蒂斯城，或者我们更喜欢称之为 Fortis。你有兴趣吗？	dialogue	Regulus Cento	Regulus Cento
+Speaking of which, Crown Prince Itzla Arkan has asked Primio and I to escort you to our capital city of Civitas illa Fortis, or Fortis as we prefer to call it. Is that something you'd be interested in?	说到这个，伊茨拉.阿坎王储让普里米奥和我护送你到我们的首都福蒂斯城，或者我们更喜欢称之为 Fortis。你有兴趣吗？	dialogue	Regulus Cento	Regulus Cento
 Of course!	当然！	dialogue	Regulus Cento	Player
-Excellent! Now, I know Prince Itzla is very keen to meet with you once we reach the capital, so he's sending the Tullus twins to greet you on arrival. I'll be sure to point them out to you once we're there.	太好了！现在，我知道伊兹拉王子很想在抵达首都后与你见面，所以他派图卢斯双胞胎在你到达时迎接你。到了那里我一定会指给你看。	dialogue	Regulus Cento	Regulus Cento
+Excellent! Now, I know Prince Itzla is very keen to meet with you once we reach the capital, so he's sending the Tullus twins to greet you on arrival. I'll be sure to point them out to you once we're there.	太好了！现在，我知道伊茨拉王子很想在抵达首都后与你见面，所以他派图卢斯双胞胎在你到达时迎接你。到了那里我一定会指给你看。	dialogue	Regulus Cento	Regulus Cento
 Sounds good.	听起来不错。	dialogue	Regulus Cento	Player
 So, ready for your first journey to Varlamore?	那么，准备好第一次前往瓦拉莫尔了吗？	dialogue	Regulus Cento	Regulus Cento
 Let's do it!	我们走吧！	dialogue	Regulus Cento	Player
 Kuani! We will depart at once.	Kuani！我们立刻出发。	dialogue	Regulus Cento	Regulus Cento
 Well, here we are! Welcome to Fortis!	好了，我们到了！欢迎来到 Fortis！	dialogue	Regulus Cento	Regulus Cento
-I'm glad you think so! Now, I'm sure you're keen to get exploring, but Prince Itzla is very keen to meet with you first.	很高兴你这么想！现在，我相信你很想开始探索，但伊兹拉王子很想先见你。	dialogue	Regulus Cento	Regulus Cento
+I'm glad you think so! Now, I'm sure you're keen to get exploring, but Prince Itzla is very keen to meet with you first.	很高兴你这么想！现在，我相信你很想开始探索，但伊茨拉王子很想先见你。	dialogue	Regulus Cento	Regulus Cento
 You mentioned he'd be sending some people to meet with me?	你提到他会派人来见我？	dialogue	Regulus Cento	Player
 Yes, the Tullus twins. That's them just to the west, by the stairs up to the palace. Why don't you head on over and introduce yourself?	是的，图卢斯双胞胎。他们就在西边，通往宫殿的楼梯旁。你不过去自我介绍一下吗？	dialogue	Regulus Cento	Regulus Cento
 There's something I need to do first.	我有件事需要先做。	dialogue	Regulus Cento	Player
@@ -59573,7 +59573,7 @@ How am I supposed to get past this?	我该怎么过去？	dialogue	Weast side49	
 Did that owl statue just move?	那只猫头鹰雕像刚才动了吗？	dialogue	Weast side49	weast side49
 I can't wait until I get full graceful, then I can head back to the rooftop courses.	我等不及凑齐全套优雅套装了，那样我就能回到屋顶课程训练了。	dialogue	Weast side49	weast side49
 I wonder if the Hallowed grapple is worth it?	我在想神圣钩爪值不值得入手？	dialogue	Weast side49	weast side49
-I wish I could trade Hallowed marks in for amylase crystals.	真希望能用神圣印记兑换淀粉酶结晶。	dialogue	Weast side49	weast side49
+I wish I could trade Hallowed marks in for amylase crystals.	真希望能用圣印兑换淀粉酶结晶。	dialogue	Weast side49	weast side49
 Two pieces dyed, four more to go!	染了两件，还有四件要染！	dialogue	Weast side49	weast side49
 Well, this is definitely more difficult than training on rooftop courses.	嗯，这绝对比在屋顶课程训练更难。	dialogue	Weast side49	weast side49
 Greetings, stranger. How can I help you?	你好，陌生人。有什么能帮你的？	dialogue	Weave	Weave
