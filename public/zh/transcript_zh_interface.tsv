@@ -37239,3 +37239,17 @@ I spoke with the Odd Old Man living in Silvarea, and he told me he had even more
 I spoke to Akrisae and he told me there had been a possible sighting of the Dark Squall at the Black Knights' Fortress. He sent Silif to investigate, but lost contact with him. I travelled to the Black Knights' Fortress myself to investigate and found a Strange Tile that might be of relevance.	我与阿克里赛交谈，他告诉我有人在黑骑士要塞疑似目击了黑风暴。他派西利夫去调查，但与他失去了联系。我亲自前往黑骑士要塞调查，发现了一块可能有关的奇怪的瓷砖。	journal	wiki_rescrape	wiki_rescrape
 I finished off the Totem by decorating it with various Wooden Items. I should speak to Ranulph and Isadora again and see what needs doing now.	我用各种木制物品装饰图腾，完成了它。我应该再次与拉努尔夫和伊莎多拉交谈，看看现在需要做什么。	journal	wiki_rescrape	wiki_rescrape
 I started work on the Totem by rebuilding the main structure of it. It now needs carving. Ranulph and Isadora might be able to give me some advice on how to do that.	我重建了图腾的主体结构，开始了制作。现在它需要雕刻。拉努尔夫和伊莎多拉也许能就如何雕刻给我一些建议。	journal	wiki_rescrape	wiki_rescrape
+Insect Net	捕虫网	interface	qa-test-0.4.0	
+Wasps	黄蜂	interface	qa-test-0.4.0	
+Killer wasps	杀手黄蜂	interface	qa-test-0.4.0	
+Honey buzzards	蜂鹰	interface	qa-test-0.4.0	
+Black honey buzzards	黑蜂鹰	interface	qa-test-0.4.0	
+A range of <colNum0>mobile updates</col> have arrived, mainly featuring <colNum1>improvements for budding 'Scapers</col>.	一系列<colNum0>移动端更新</col>已经上线，主要是<colNum1>面向新手玩家的改进</col>。	interface	qa-test-0.4.0	
+I travelled to the Blue Moon Inn in southern Varrock and found Dr Harlow. He told me that vampyres are hard to kill due to their ability to regenerate. However, he gave me a Stake and told me I could use it to prevent the regeneration.	我前往维洛克城南部的蓝月旅馆，找到了哈洛博士。他告诉我，吸血鬼因其再生能力而难以杀死。不过，他给了我一根木桩，并告诉我可以用它来阻止再生。	journal	qa-test-0.4.0	
+He set me up with a free house of my own, in Rimmington, and gave me a crate of Construction supplies to help decorate it.	他在里明顿村免费给了我一栋属于自己的房子，还送了我一箱建筑用品，帮我装修。	journal	qa-test-0.4.0	
+I can buy armour appropriate to my White Knight level. I can improve this level by killing Black Knights I am currently a NOVICE White Knight with a kill score of <Num0>.	我可以购买与我白骑士等级相称的盔甲。击杀黑骑士可以提升这个等级。我目前是一名新手白骑士，击杀分数为<Num0>。	journal	qa-test-0.4.0	
+I can buy armour appropriate to my White Knight level. I can improve this level by killing Black Knights I am currently a PEON White Knight with a kill score of <Num0>.	我可以购买与我白骑士等级相称的盔甲。击杀黑骑士可以提升这个等级。我目前是一名杂役白骑士，击杀分数为<Num0>。	journal	qa-test-0.4.0	
+I can buy armour appropriate to my White Knight level. I can improve this level by killing Black Knights I am currently a PAGE White Knight with a kill score of <Num0>.	我可以购买与我白骑士等级相称的盔甲。击杀黑骑士可以提升这个等级。我目前是一名侍从白骑士，击杀分数为<Num0>。	journal	qa-test-0.4.0	
+I can buy armour appropriate to my White Knight level. I can improve this level by killing Black Knights I am currently a NOBLE White Knight with a kill score of <Num0>.	我可以购买与我白骑士等级相称的盔甲。击杀黑骑士可以提升这个等级。我目前是一名贵族白骑士，击杀分数为<Num0>。	journal	qa-test-0.4.0	
+I can buy armour appropriate to my White Knight level. I can improve this level by killing Black Knights I am currently a ADEPT White Knight with a kill score of <Num0>.	我可以购买与我白骑士等级相称的盔甲。击杀黑骑士可以提升这个等级。我目前是一名专家白骑士，击杀分数为<Num0>。	journal	qa-test-0.4.0	
+I can buy armour appropriate to my White Knight level. I can improve this level by killing Black Knights I am currently a MASTER White Knight with a kill score of <Num0>.	我可以购买与我白骑士等级相称的盔甲。击杀黑骑士可以提升这个等级。我目前是一名大师白骑士，击杀分数为<Num0>。	journal	qa-test-0.4.0	
